@@ -1,0 +1,23 @@
+LIBRARY user32.dll
+EXPORTS
+ LoadCursorA
+ RegisterClassA
+ CreateWindowExA
+ ShowWindow
+ UpdateWindow
+ GetMessageA
+ TranslateMessage
+ DispatchMessageA
+ DefWindowProcA
+ PostQuitMessage
+ SendMessageA
+ SetWindowTextA
+ GetWindowTextA
+ GetWindowTextLengthA
+ DestroyWindow
+ SetFocus
+ IsDialogMessageA
+ OpenClipboard
+ EmptyClipboard
+ SetClipboardData
+ CloseClipboard
