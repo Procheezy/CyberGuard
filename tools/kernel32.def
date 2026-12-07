@@ -1,0 +1,8 @@
+LIBRARY kernel32.dll
+EXPORTS
+ GetModuleHandleA
+ ExitProcess
+ GlobalAlloc
+ GlobalLock
+ GlobalUnlock
+ GlobalFree
